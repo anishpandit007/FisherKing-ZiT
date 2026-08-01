@@ -1,3 +1,13 @@
+> [!IMPORTANT]
+> **Repository Consolidated**
+>
+> This workflow collection has moved to the [FisherKing Series](https://github.com/anishpandit007/FisherKing-Series) repository.
+>
+> ZiT workflows are now maintained at:
+> [workflows/image-generation/zit](https://github.com/anishpandit007/FisherKing-Series/tree/main/workflows/image-generation/zit)
+>
+> This repository is retained for historical links and references and is no longer maintained.
+> 
 # FisherKing ZiT
 
 A collection of ComfyUI reference workflows for ZiT image generation.
