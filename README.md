@@ -2,7 +2,7 @@
 
 A collection of ComfyUI reference workflows for ZiT image generation.
 
-Part of the FisherKing ComfyUI workflow collection.
+Part of the [FisherKing](https://github.com/anishpandit007/FisherKing) ComfyUI workflow collection.
 
 ## Overview
 
